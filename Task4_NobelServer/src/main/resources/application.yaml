@@ -1,0 +1,14 @@
+ktor:
+  deployment:
+    port: 8080
+    host: 0.0.0.0
+  application:
+    modules:
+      - com.example.nobelserver.ApplicationKt.module
+
+jwt:
+  secret: "super-secret-key-for-module-6-task-4-32"
+  issuer: "nobel-api"
+  audience: "nobel-clients"
+  realm: "Access to Nobel API"
+  expirationMinutes: 30

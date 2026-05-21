@@ -1,0 +1,20 @@
+ktor:
+  deployment:
+    port: 8080
+    host: 0.0.0.0
+  application:
+    modules:
+      - com.example.nobelserver.ApplicationKt.module
+
+jwt:
+  secret: "super-secret-key-for-module-6-task-5-32"
+  issuer: "nobel-api-db"
+  audience: "nobel-clients"
+  realm: "Access to Nobel API DB"
+  expirationMinutes: 30
+
+db:
+  jdbcUrl: "jdbc:postgresql://ep-still-mode-aq0zd00c-pooler.c-8.us-east-1.aws.neon.tech/neondb?sslmode=require"
+  user: "neondb_owner"
+  password: "npg_1bHwyGnABEZ8"
+  maxPoolSize: 10

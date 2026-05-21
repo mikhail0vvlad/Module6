@@ -1,0 +1,14 @@
+netstat -aon | findstr :8080
+выдаст например 
+D:\Module 6 LAST\Module 6\Task4_NobelServer>netstat -aon | findstr :8080
+  TCP    0.0.0.0:8080           0.0.0.0:0              LISTENING       19968
+  TCP    [::]:8080              [::]:0                 LISTENING       19968
+
+рубим
+taskkill /F /PID 19968
+проверяем
+netstat -aon | findstr :8080
+
+
+стартуем сервер
+gradlew.bat run

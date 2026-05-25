@@ -1,8 +1,6 @@
 ﻿# Module 6 - Kotlin / Android
 
-РџСЂР°РєС‚РёС‡РµСЃРєРёРµ Р·Р°РґР°РЅРёСЏ РњРѕРґСѓР»СЏ 6.
 
-| # | Р—Р°РґР°РЅРёРµ | РЎС‚РµРє |
 |---|---------|------|
 | 1 | Task1_PhotoCatalog | Retrofit, Picsum, SAF |
 | 2 | Task2_NobelLaureates | Ktor Client, Nobel Prize API |
